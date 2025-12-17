@@ -1,0 +1,71 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+build/
+develop-eggs/
+dist/
+downloads/
+eggs/
+.eggs/
+lib/
+lib64/
+parts/
+sdist/
+var/
+wheels/
+*.egg-info/
+.installed.cfg
+*.egg
+
+# Virtual Environment
+venv/
+env/
+ENV/
+.venv
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+
+# Environment variables
+.env
+.env.local
+
+# MongoDB
+*.log
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Test results (keep scripts, ignore results)
+*.pyc
+.pytest_cache/
+.coverage
+htmlcov/
+
+# Testing files (exclude test scripts, but keep app/models/test.py which is a model)
+scripts/test_*.py
+scripts/run_and_test.py
+scripts/test_all_with_mock_data.py
+scripts/test_endpoints_simple.py
+scripts/test_api.py
+scripts/test_setup.py
+scripts/validate_code.py
+run_tests.sh
+test_all_endpoints.sh
+test_*.sh
+*_test.sh
+
+# Documentation/Markdown files (exclude all .md files)
+*.md
+
+# Temporary files
+*.tmp
+*.bak
